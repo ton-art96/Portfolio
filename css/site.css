@@ -1,0 +1,159 @@
+/* Ton Romero portfolio. Round 3 branding: Eclipse type (Instrument Serif, Inter, JetBrains Mono),
+   Velvet Noir palette, Red Glow gradients, north star mark. */
+:root{color-scheme:dark;--noir:#1b1717;--wine:#420a0d;--cherry:#810100;--rosso:#d40000;--glow:#ff4a3d;--ivory:#fffef7;--gold:#ebcb80;--mute:#c9bdb4;--soft:#e8dcd6;--line:#3a2c2c;--card:#241c1c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--noir);color:var(--ivory);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,20px)}
+.mono{font:500 11px/1.2 'JetBrains Mono',monospace;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.small{font-size:13px;color:var(--mute)}
+#page{transform-origin:50% 0}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(27,23,23,.55);border-bottom:1px solid rgba(255,254,247,.06)}
+nav.top .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{display:flex;align-items:flex-start;gap:2px;font:400 26px/1 'Instrument Serif',Georgia,serif;letter-spacing:-.01em;text-decoration:none}
+.logo svg{width:13px;fill:var(--rosso);margin-top:-6px}
+.links{display:flex;gap:32px;font-size:15px}
+.links a,.textlink{text-decoration:none;color:var(--soft);background:linear-gradient(var(--rosso),var(--rosso)) 0 100%/0 1.5px no-repeat;transition:background-size .3s,color .2s;padding-bottom:2px}
+.links a:hover,.textlink:hover{color:var(--ivory);background-size:100% 1.5px}
+#menuBtn{display:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,254,247,.3);background:transparent;color:var(--ivory);cursor:pointer}
+#menu{position:fixed;inset:0;z-index:40;background:rgba(27,23,23,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);display:none;flex-direction:column;justify-content:center;gap:10px;padding:0 32px}
+#menu.on{display:flex}
+#menu a{font:400 44px/1.2 'Instrument Serif',Georgia,serif;text-decoration:none}
+#menuX{position:absolute;top:12px;right:20px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,254,247,.1);color:var(--ivory);font-size:18px;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(80% 90% at 78% 10%,var(--cherry) 0%,var(--wine) 42%,transparent 80%)}
+.hero .wrap{position:relative;min-height:min(86vh,760px);min-height:min(86svh,760px);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:72px;padding-top:120px}
+.hero .sky{position:absolute;inset:0;pointer-events:none}
+.hero .sky svg{position:absolute;inset:0;width:100%;height:100%}
+.hero h1{font:400 clamp(48px,8.4vw,112px)/.98 'Instrument Serif',Georgia,serif;margin:14px 0 18px;max-width:11ch;text-wrap:balance}
+.hero p{max-width:44ch;color:var(--soft);margin:0 0 28px;font-size:17px}
+
+/* buttons (style guide: filled ivory > hover Rosso Corsa + glow > pressed Cherry) */
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;height:50px;padding:0 24px;border-radius:999px;background:var(--ivory);color:var(--noir);text-decoration:none;font:600 15px Inter,sans-serif;border:0;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s,border-color .2s}
+.btn:hover{background:var(--rosso);color:var(--ivory);box-shadow:0 0 28px rgba(212,0,0,.55)}
+.btn:active{background:var(--cherry);box-shadow:none}
+.btn.ghost{background:transparent;color:var(--ivory);border:1px solid rgba(255,254,247,.35)}
+.btn.ghost:hover{border-color:var(--ivory);box-shadow:none}
+.btn.ghost:active{background:var(--wine)}
+
+/* sections */
+section.band{padding:88px 0 40px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.head h2{font:400 clamp(36px,5vw,56px)/1 'Instrument Serif',Georgia,serif;margin:10px 0 0}
+.head p{margin:0;color:var(--mute);max-width:36ch;font-size:15px}
+
+/* card stack */
+.stack{position:relative}
+.slot{position:sticky;height:520px;margin-bottom:36px}
+.card{all:unset;box-sizing:border-box;display:grid;grid-template-rows:1fr auto;width:100%;height:100%;border-radius:28px;background:var(--card);border:1px solid var(--line);overflow:hidden;cursor:pointer;transform-origin:50% 0;box-shadow:0 -14px 40px rgba(0,0,0,.45)}
+.card:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.card .meta{padding:20px 24px 24px;display:flex;flex-direction:column;gap:6px}
+.card .meta strong{font:400 clamp(28px,3.4vw,44px)/1.05 'Instrument Serif',Georgia,serif}
+.card .meta .d{color:var(--mute);font-size:15px;max-width:40ch}
+.card .meta .o{margin-top:8px;font-size:14px;color:var(--gold)}
+.art{position:relative;overflow:hidden;height:100%}
+.art .l{position:absolute;will-change:transform}
+.art .shot{left:9%;right:9%;top:13%;bottom:-4%;border-radius:14px 14px 0 0;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55);border:1px solid rgba(255,254,247,.18);border-bottom:0}
+.art .shot img{width:100%;height:100%;object-fit:cover;display:block}
+.art .star{right:6%;top:8%;width:7%;max-width:44px;min-width:22px;fill:var(--gold)}
+.gone{visibility:hidden}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:28px;background:radial-gradient(80% 70% at 60% 20%,var(--cherry),var(--wine) 60%,var(--card));display:grid;place-items:center;overflow:hidden;border:1px solid var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.tr{display:flex;align-items:flex-start;font:400 clamp(90px,12vw,150px)/1 'Instrument Serif',Georgia,serif;letter-spacing:-.02em}
+.tr svg{width:.28em;fill:var(--ivory);margin-top:-.08em}
+.about h2{font:400 clamp(36px,5vw,56px)/1.02 'Instrument Serif',Georgia,serif;margin:12px 0 16px}
+.about p{color:var(--soft);margin:0 0 14px;max-width:56ch}
+.about .mono{display:block;margin-bottom:16px}
+#aboutBtns{margin-top:22px}
+
+/* contact + footer */
+.contact{text-align:center;padding:110px 0;background:radial-gradient(60% 80% at 50% 100%,var(--cherry) 0%,var(--wine) 40%,transparent 75%)}
+.contact h2{font:400 clamp(44px,7vw,96px)/1 'Instrument Serif',Georgia,serif;margin:14px 0 22px}
+.contact .btns{justify-content:center}
+#copied{margin-top:14px;min-height:1.6em}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* case study window (iOS app-launch zoom) */
+#win{position:fixed;inset:0;z-index:60;display:none;background:var(--noir)}
+#win.on{display:block}
+#inner{position:absolute;inset:0;transform-origin:0 0;background:var(--noir)}
+#scr{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain}
+#cover{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none}
+#cover>*{width:100%;height:100%}
+#x{position:absolute;top:16px;right:16px;z-index:3;width:46px;height:46px;border-radius:50%;border:0;background:rgba(27,23,23,.65);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ivory);font-size:18px;cursor:pointer}
+#x:hover{background:var(--rosso)}
+#bar{position:absolute;left:0;right:0;bottom:0;height:44px;z-index:3;display:grid;place-items:center;touch-action:none;cursor:grab}
+#bar i{width:134px;height:5px;border-radius:3px;background:rgba(255,254,247,.6)}
+
+/* case study layout (from Figma "Light Edit") */
+.cs{position:relative;overflow:hidden;padding-bottom:110px}
+.cs .glow{position:absolute;left:36%;top:-420px;width:min(1300px,120vw);height:900px;border-radius:50%;background:radial-gradient(closest-side,rgba(129,1,0,.75),rgba(66,10,13,.45) 55%,transparent);pointer-events:none}
+.cs .wrap{position:relative}
+.cs-hero{padding-top:clamp(90px,14vh,170px)}
+@supports(height:1svh){.cs-hero{padding-top:clamp(90px,14svh,170px)}}
+.cs-hero h1{font:400 clamp(44px,6.6vw,88px)/1.04 'Instrument Serif',Georgia,serif;margin:22px 0 22px;letter-spacing:-.01em;text-wrap:balance}
+.cs-hero .lede{font-size:clamp(17px,1.7vw,22px);line-height:1.55;color:var(--soft);max-width:36em;margin:0}
+.fig{margin:0}
+.fig img{display:block;width:100%;height:auto;border-radius:16px;background:var(--card)}
+.cs .heroimg{margin-top:72px}
+.cs .heroimg img{border-radius:20px}
+.ovw{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4.2fr);gap:clamp(32px,8vw,96px);margin-top:104px}
+.ovw p{font-size:17px;line-height:1.75;color:var(--soft);margin:18px 0 0}
+.ovw .dis{font-size:13px;line-height:1.6;color:var(--mute);margin-top:20px}
+.ovw dl{margin:0;display:grid;gap:28px;align-content:start}
+.ovw dt{font:500 11px/1.4 'JetBrains Mono',monospace;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.ovw dd{margin:6px 0 0;font-size:17px}
+.cs hr{border:0;height:1px;background:var(--line);margin:112px 0 96px}
+.sec+.sec{margin-top:120px}
+.sh{display:grid;grid-template-columns:minmax(0,420fr) minmax(0,680fr);gap:clamp(24px,8vw,100px)}
+.sh h2{font:400 clamp(32px,3.6vw,44px)/1.15 'Instrument Serif',Georgia,serif;margin:14px 0 0}
+.sh .body p{font-size:17px;line-height:1.75;color:var(--soft);margin:0 0 18px}
+.sh .body p:last-child{margin-bottom:0}
+.imgs{display:flex;gap:24px;margin-top:48px;align-items:flex-start}
+.imgs .fig{flex:var(--r) 1 0}
+.cap{font:400 12px/1.6 'JetBrains Mono',monospace;color:var(--mute);margin:16px 0 0}
+.ref{margin-top:40px;max-width:690px;padding:25px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.ref .imgs{margin-top:16px;gap:16px}
+.ref .fig img{border-radius:10px}
+.next{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;width:100%;margin-top:160px;padding:48px 56px;border-radius:28px;background:var(--card);border:1px solid var(--line);transition:border-color .2s,box-shadow .2s}
+.next strong{display:block;font:400 clamp(30px,4vw,44px)/1.1 'Instrument Serif',Georgia,serif;margin-top:12px}
+.next .arr{font-size:44px;line-height:1;transition:transform .25s}
+.next:hover{border-color:var(--rosso);box-shadow:0 0 40px rgba(212,0,0,.25)}
+.next:hover .arr{transform:translateX(6px)}
+.next:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+@media(min-width:820px){
+ .card{grid-template-rows:none;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+ .card .art{order:2}
+ .card .meta{justify-content:flex-end;padding:36px}
+}
+@media(max-width:819px){
+ .links{display:none}#menuBtn{display:grid;place-items:center}
+ .slot{height:550px}
+ .card .art{height:250px}
+ .about{grid-template-columns:1fr;gap:28px}
+ .photo{aspect-ratio:4/3}
+ .head{flex-direction:column;align-items:flex-start}
+ .ovw,.sh{grid-template-columns:1fr}
+ .ovw{gap:40px;margin-top:64px}
+ .cs .heroimg{margin-top:44px}
+ .cs hr{margin:72px 0 64px}
+ .sec+.sec{margin-top:80px}
+ .imgs{flex-direction:column;gap:16px;margin-top:32px}
+ .imgs .fig{flex:none;width:100%}
+ .ref .imgs{flex-direction:row}
+ .ref .imgs .fig{flex:var(--r) 1 0;width:auto}
+ .next{padding:32px 28px;margin-top:100px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

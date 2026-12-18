@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>Ton Romero · UI/UX Designer</title>
+<meta name="claude:search" content="A dark, night-sky portfolio website for a UI/UX designer, with a hero of gold four-point stars on a wine-red glow. Case study cards stack as you scroll and zoom open full screen like a phone app launching, with sections, captioned screenshots and a next case study link. Also an about section and contact area.">
+<meta name="description" content="Ton Romero is a UI/UX designer working on data dashboards and spatial interfaces for Apple Vision Pro. Case studies: Financial Transparency Portal, Vision Pro Tour and Vision Pro Field Review.">
+<meta name="theme-color" content="#1b1717">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ton Romero · UI/UX Designer">
+<meta property="og:description" content="Ton Romero, UI/UX designer for spatial apps and data dashboards.">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="ns" d="M50 0L55.5 56.5L82 62L55.5 67.5L50 92L44.5 67.5L18 62L44.5 56.5Z"/><filter id="bl26" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="26"/></filter><filter id="bl9" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9"/></filter></defs></svg>
+<div id="page">
+<nav class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Ton Romero, back to top"><span>Ton Romero</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#ns"/></svg></a>
+  <div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  <button id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="sky" aria-hidden="true">
+    <svg viewBox="0 0 1200 760" preserveAspectRatio="xMaxYMin slice" class="px" data-p=".25"><g filter="url(#bl26)"><use href="#ns" transform="translate(720 0) scale(4.4)" fill="#ff6b5e" opacity=".5"/></g></svg>
+    <svg viewBox="0 0 1200 760" preserveAspectRatio="xMaxYMin slice" class="px" data-p=".12">
+      <use href="#ns" transform="translate(820 120) scale(1.6)" fill="#ebcb80"/>
+      <use href="#ns" transform="translate(1060 380) scale(.5)" fill="#ebcb80"/>
+      <use href="#ns" transform="translate(620 90) scale(.3)" fill="#ebcb80"/>
+      <use href="#ns" transform="translate(1000 70) scale(.22)" fill="#ebcb80"/>
+    </svg>
+    <svg viewBox="0 0 1200 760" preserveAspectRatio="xMaxYMin slice" class="px" data-p=".05"><g fill="#fffef7"><circle cx="120" cy="140" r="1.6"/><circle cx="320" cy="80" r="1.2"/><circle cx="520" cy="220" r="1"/><circle cx="760" cy="420" r="1.4"/><circle cx="1140" cy="240" r="1.2"/><circle cx="420" cy="330" r="1"/><circle cx="960" cy="600" r="1.2"/></g></svg>
+  </div>
+  <div class="wrap">
+    <span class="mono">UI / UX Designer</span>
+    <h1>Where the stars line up.</h1>
+    <p>Ton Romero, UI/UX designer for spatial apps and data dashboards.</p>
+    <div class="btns"><a class="btn" href="#work">View case studies</a><a class="btn ghost" href="#about">About me</a></div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="work"><div class="wrap">
+  <div class="head"><div><span class="mono">Selected work</span><h2>Case studies</h2></div><p>Scroll to stack, tap a card to open it.</p></div>
+  <div class="stack" id="stack"></div>
+  <noscript><p class="small">The case studies open with JavaScript. Please turn it on to read them.</p></noscript>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
+  <div class="photo" id="photo" aria-hidden="true"><span class="tr">TR<svg viewBox="0 0 100 100"><use href="#ns"/></svg></span></div>
+  <div>
+    <span class="mono">About</span>
+    <p>When I learned about my north node, the point in a birth chart said to show your true direction, mine pointed to friendship, community and balance. It gave a name to what already drives my work: bringing people and their ideas together.</p>
+    <p>I'm Ton Romero, a UI/UX designer working on spatial apps for Apple Vision Pro and data dashboards, with roots in 3D modelling and animation. I take projects from first user flows to polished UI, prototypes and design systems.</p>
+    <p>Away from the screen I'm illustrating, sewing, scuba diving, hiking in the snow, or reading the stars.</p>
+    <div class="btns" id="aboutBtns"></div>
+  </div>
+</div></section>
+</main>
+
+<section class="contact" id="contact"><div class="wrap">
+  <span class="mono">Contact</span>
+  <h2>Let's line up the stars.</h2>
+  <div class="btns" id="contactBtns"></div>
+  <p class="small" id="copied" aria-live="polite"></p>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Ton Romero</span><span>Designed in Figma, built by hand.</span></div></footer>
+</div>
+
+<div id="menu" role="dialog" aria-modal="true" aria-label="Menu"><button id="menuX" aria-label="Close menu">✕</button><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+
+<div id="win" role="dialog" aria-modal="true" aria-label="Case study">
+  <div id="inner"><div id="scr"></div></div>
+  <div id="cover"></div>
+  <button id="x" aria-label="Close case study">✕</button>
+  <div id="bar" title="Drag up to close"><i></i></div>
+</div>
+
+<script src="js/content.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
